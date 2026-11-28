@@ -1,0 +1,15 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# 构建目录
+build/
+.build/
+
+# Visual Studio 缓存
+.vs/
+
+# 调试文件
+*.pdb
+*.ilk
